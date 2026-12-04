@@ -106,9 +106,9 @@ function buildHeader() {
       class: 'btn btn--outline btn--sm nav__portfolio',
       href: 'https://www.nehamishra.com.np/',
       title: 'Visit Neha Ratna Mishra Portfolio',
-      'aria-label': 'Back to portfolio website',
+      'aria-label': 'Go to portfolio website',
     },
-    [icon('arrow-left', 15), el('span', { text: 'Portfolio' })]
+    [icon('home', 16), el('span', { class: 'nav__portfolio-label', text: 'Portfolio' })]
   );
 
   const toggle = el('button', {

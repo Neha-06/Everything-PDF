@@ -2098,35 +2098,22 @@ main#app {
 
 @media (max-width: 560px) {
   .site-header__inner {
-    gap: 8px;
-    padding-inline: 14px;
-  }
-  .brand {
-    gap: 8px;
-    font-size: 0.9375rem;
-  }
-  .brand__mark {
-    width: 32px;
-    height: 32px;
-    border-radius: 10px;
-  }
-  .nav {
-    gap: 4px;
+    gap: 10px;
+    padding-inline: 16px;
   }
   .nav__link {
-    padding: 6px 8px;
-    font-size: 0.8125rem;
-    gap: 4px;
+    padding: 7px 9px;
+    font-size: 0.8438rem;
+    gap: 5px;
   }
   .nav__portfolio {
-    height: 32px;
-    padding: 0 9px;
-    font-size: 0.8125rem;
-    gap: 4px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    gap: 0;
   }
-  .theme-toggle {
-    width: 32px;
-    height: 32px;
+  .nav__portfolio-label {
+    display: none;
   }
   .site-footer {
     padding-top: 32px;
