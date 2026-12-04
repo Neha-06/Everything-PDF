@@ -116,6 +116,15 @@ main#app {
   height: 15px;
 }
 
+.nav__portfolio {
+  gap: 6px;
+}
+
+.nav__portfolio svg {
+  width: 15px;
+  height: 15px;
+}
+
 /* Dropdown */
 .dropdown {
   position: relative;
@@ -2088,6 +2097,37 @@ main#app {
 }
 
 @media (max-width: 560px) {
+  .site-header__inner {
+    gap: 8px;
+    padding-inline: 14px;
+  }
+  .brand {
+    gap: 8px;
+    font-size: 0.9375rem;
+  }
+  .brand__mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+  }
+  .nav {
+    gap: 4px;
+  }
+  .nav__link {
+    padding: 6px 8px;
+    font-size: 0.8125rem;
+    gap: 4px;
+  }
+  .nav__portfolio {
+    height: 32px;
+    padding: 0 9px;
+    font-size: 0.8125rem;
+    gap: 4px;
+  }
+  .theme-toggle {
+    width: 32px;
+    height: 32px;
+  }
   .site-footer {
     padding-top: 32px;
   }

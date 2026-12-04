@@ -100,6 +100,17 @@ function buildHeader() {
   });
   window.addEventListener('hashchange', () => setOpen(false));
 
+  const portfolioBtn = el(
+    'a',
+    {
+      class: 'btn btn--outline btn--sm nav__portfolio',
+      href: 'https://www.nehamishra.com.np/',
+      title: 'Visit Neha Ratna Mishra Portfolio',
+      'aria-label': 'Back to portfolio website',
+    },
+    [icon('arrow-left', 15), el('span', { text: 'Portfolio' })]
+  );
+
   const toggle = el('button', {
     class: 'theme-toggle',
     type: 'button',
@@ -115,7 +126,7 @@ function buildHeader() {
   ]);
 
   return el('header', { class: 'site-header' }, [
-    el('div', { class: 'container site-header__inner' }, [brand, el('nav', { class: 'nav' }, [dropdown, toggle])]),
+    el('div', { class: 'container site-header__inner' }, [brand, el('nav', { class: 'nav' }, [dropdown, portfolioBtn, toggle])]),
   ]);
 }
 
